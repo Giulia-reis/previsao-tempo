@@ -1,0 +1,73 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: rgb(233, 181, 213);
+    border-radius: 20px;
+}
+.principal{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(224, 224, 224);
+    height: 100vh;
+    width: 100vw;
+}
+
+.caixa-maior{
+    background-color: rgb(243, 119, 195);
+    width: 95%;
+    max-width: 720px;
+    opacity: 0.8;
+    padding: 20px;
+    border-radius: 20px;
+    
+}
+.titulo{
+    text-transform: uppercase;
+    background-color: beige;
+    opacity: 0.8;
+    margin-top: 2rem;
+    color: rgb(180, 180, 180);
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 20px;
+    
+}
+.input-cidade{
+border: none;
+outline: none;
+padding: 10px;
+border-radius: 25px;
+font-size: 1.5rem;
+background-color: rgb(252, 168, 231);
+width: calc(10- 10px);
+
+}
+.pesquisar{
+border: none;
+outline: none;
+padding: 10px;
+margin-top: 1rem;
+margin-bottom: 2rem;
+cursor: pointer;
+border-radius: 24px;
+font-size: 1.5rem;
+}
+.pesquisar:hover{
+    background-color: rgb(255, 100, 229);
+
+}
+.pesquisar:active{
+    background-color: rgb(204, 0, 102);
+    color: white;
+    opacity: 0.7rem;
+
+
+}
+.img{
+    width: 5rem;
+    font-size: 10rem;
+    border-radius: 5rem;
+}
